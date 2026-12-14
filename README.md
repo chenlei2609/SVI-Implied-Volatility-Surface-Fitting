@@ -1,6 +1,6 @@
 # SPX implied volatility smiles with SVI
 
-Does penalizing day-to-day changes in model parameters make the fitted volatility smile more stable? This study compares independent daily fits of the Stochastic Volatility Inspired (SVI) model with a ridge penalty that anchors each fit to the previous successful calibration.
+This project compares independent daily fits of the Stochastic Volatility Inspired (SVI) model with a ridge penalty that anchors each fit to the previous successful calibration.
 
 [Analysis notebook](notebook/SVI_Volatility_Fitting.ipynb) · [Figures](outputs/figures/) · [Results tables](outputs/tables/)
 
