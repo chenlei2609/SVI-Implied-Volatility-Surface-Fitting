@@ -1,0 +1,17 @@
+dataset,column,source_dtype,parsed_dtype,missing_count
+options,pricedate,object,datetime64[ns],0
+options,Expiry,object,datetime64[ns],0
+options,strike,int64,int64,0
+options,option_type,object,object,0
+options,impliedvol,float64,float64,2074
+futures,query_date,object,datetime64[ns],0
+futures,ID,object,object,0
+futures,fut_last_trade_dt(),object,datetime64[ns],0
+futures,px_last(dates=#dt),float64,float64,3721
+futures,px_bid(dates=#dt),float64,float64,10408
+futures,px_mid(dates=#dt),float64,float64,10680
+futures,px_low(dates=#dt),float64,float64,10499
+futures,px_high(dates=#dt),float64,float64,10499
+futures,px_open(dates=#dt),float64,float64,10499
+futures,px_volume(dates=#dt),float64,float64,10471
+futures,px_ask(dates=#dt),float64,float64,10638

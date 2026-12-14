@@ -1,0 +1,9 @@
+check,invalid_count
+option_duplicate_keys,0
+futures_duplicate_keys,0
+option_nonpositive_strikes,0
+option_nonpositive_reported_iv,0
+option_nonfinite_reported_iv,0
+option_expired_on_pricing_date,0
+futures_nonpositive_reported_last,0
+futures_nonfinite_reported_last,0
